@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit&display=swap');
+
+.section-title {
+  text-align: center;
+}
+.content-wrapper {
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+}
+
+.movie-card {
+  display: flex;
+  flex-direction: row;
+  background-color: white;
+  align-items: flex-start;
+  width: 400px;
+  min-height: 200px;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+  gap: 16px;
+}
+
+.movie-card img {
+    width: 103px;
+    height: 100px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.movie-info {
+  flex: 1;
+  color: black;
+  font-family: "Kanit", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.movie-info p {
+    margin: 10px 0;
+}
+
+.movie-info p:first-child {
+  margin-top: 0;
+}
+
+.movie-list-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.genre-badge {
+  background-color: #EAAC99;
+  border-radius: 10px;
+  padding: 4px 12px;
+  font-size: 14px;
+  margin-right: 4px;
+}
+
+.team-card {
+  width: 381px;
+  height: 69px;
+  border-radius: 10px;
+  background-color: white;
+  color: black;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  font-family: "Kanit", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 18px;
+}
+
+.child-card {
+  margin-left: 70px;
+}
