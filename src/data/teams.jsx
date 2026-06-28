@@ -23,8 +23,12 @@ const teams = [
     name: "Vitamilk",
     children: [
       {
-        id: "C-001-1",
-        name: "Milo",
+        id: "A-001-1",
+        name: "Diya",
+      },
+      {
+        id: "A-001-2",
+        name: "Beatriz",
       },
     ],
   },

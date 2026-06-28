@@ -1,0 +1,96 @@
+.App {
+    text-align: center;
+    color: #1a1a1a;
+    background-color: #ffffff;
+    min-height: 100vh;
+    padding: 20px 0;
+  }
+  
+  .section-title {
+    margin-top: 20px;
+    font-size: 28px;
+    font-weight: 700;
+  }
+  
+  .movie-list-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding: 40px 0;
+  }
+  
+  .movie-card {
+    display: flex;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    width: 480px;
+    padding: 16px;
+    text-align: left;
+  }
+  
+  .movie-image {
+    width: 80px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 16px;
+  }
+  
+  .movie-info p {
+    margin: 4px 0;
+    font-size: 14px;
+    color: #1a1a1a;
+  }
+  
+  .movie-title {
+    font-weight: 600;
+  }
+  
+  .movie-genres {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  
+  .genre-badge {
+    background-color: #f4a261;
+    color: #fff;
+    border-radius: 12px;
+    padding: 2px 10px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .team-list-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 0;
+  }
+  
+  .team-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+  
+  .team-card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    padding: 16px 24px;
+    width: 380px;
+    text-align: left;
+    font-size: 15px;
+    font-weight: 500;
+    color: #1a1a1a;
+  }
+  
+  .team-card-child {
+    margin-left: 60px;
+    width: 320px;
+  }
